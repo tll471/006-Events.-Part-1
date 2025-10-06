@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простое событие</title>
+</head>
+
+<body>
+    <!-- 
+        Если необходимо выполнить несколько инструкций при обработке события
+        инструкции можно вынести в отдельную функцию
+    -->
+    <div onclick="showMessage()">
+        Отправить ракету
+    </div>
+
+    <script>
+        function showMessage() {
+            document.write('Отправлена ракета на Палестину');
+        }
+    </script>
+</body>
+
+</html>
