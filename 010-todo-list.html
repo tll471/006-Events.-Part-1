@@ -103,7 +103,7 @@
             input.type = "checkbox";
 
             let p = document.createElement("p");
-
+            p.textContent = text;
 
             div.append(input);
             div.append(p);
@@ -113,7 +113,8 @@
 
         function addTaskHandler() {
 
-            if (taskNameInput.value != '') {
+            if (taskNameInput.value != '') 
+            {
                 console.log(taskNameInput.value);
                 let newTask = createTask(taskNameInput.value);
 

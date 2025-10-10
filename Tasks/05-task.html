@@ -61,6 +61,13 @@
             padding-left: 4px;
             width: 68%;
         }
+        .button_delete
+        {
+            position: absolute;
+            width: 50px;
+            height: 20px;
+            left: 500px;
+        }
     </style>
 </head>
 
@@ -72,6 +79,7 @@
 
     <div class="task-list">
         <p id="start-message">Нет новых задач</p>
+        <button class="delete_button"></button>
     </div>
 
     <script>
@@ -84,6 +92,7 @@
         let addTaskButton = document.querySelector("#add-task-btn");
         let startMessage = document.querySelector("#start-message");
         let taskList = document.querySelector(".task-list");
+        let delete_button = document.querySelector(".button_delete");
 
         addTaskButton.addEventListener("click", addTaskHandler);
 
@@ -98,8 +107,18 @@
             let p = document.createElement("p");
             p.innerText = text;
 
+            let button = document.createElement("button");
+            button.classList.add("button_delete");
+            button.textContent = "Delete";
+
+            button.addEventListener("click", function() 
+            {
+                div.remove("click", createTask);
+            });
+
             div.append(input);
             div.append(p);
+            div.append(button);
 
             return div;
         }

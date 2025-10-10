@@ -16,13 +16,15 @@
         let testBtn = document.querySelector("#testBtn");
         let removeHandlerBtn = document.querySelector("#removeHandlerBtn");
 
-        function handler() {
+        function handler() 
+        {
             alert("Обработчик события");
         }
 
         testBtn.addEventListener("click", handler); // устанавливаем обработчик на событие click
 
-        removeHandlerBtn.addEventListener("click", function () {
+        removeHandlerBtn.addEventListener("click", function () 
+        {
             testBtn.removeEventListener("click", handler); // удаляем обработчик на событие click
         });
     </script>
